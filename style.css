@@ -1,0 +1,60 @@
+*{
+    font-family: Arial, sans-seri;
+    color: #1f1f1f;
+    margin: 0px;
+}
+a{
+    text-decoration: none;
+}
+header{
+    justify-content: right;
+    display: flex;
+    padding: 10px;
+}
+nav{
+    padding: 5px;
+    margin: 3px;
+}
+.iniciodesesion{
+    border-radius: 70px;
+    background-color: #1B62D3;
+    border:none;
+    padding: 5px;
+    margin: 5px;
+}
+.letrainicial{
+    color: white;
+}
+.logoimagen{
+    text-align: center;
+    padding: 0px;
+}
+.centrar{
+    text-align: center;
+}
+table{
+    border-color: #1B62D3;
+    border: 10px;
+    padding: 10px;
+}
+.dosbotones{
+    padding-bottom: 10px;
+    margin: 0px;
+    size: 60px;
+}
+.footeruno{
+    border-collapse:collapse;
+    padding: 0px;
+    margin: 0px;
+}
+.botonbarra{
+    color: #FFF ;
+    border-radius: 60px;
+    background-color:white;
+    padding: 5px;
+    margin: 10px;
+}
+input{
+    width: 900px;
+    border: none;
+}
